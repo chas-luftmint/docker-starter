@@ -1,0 +1,5 @@
+# Lists Python dependencies, you can also pin versions
+
+flask 
+# flask==3.0.0 
+

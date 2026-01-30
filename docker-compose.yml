@@ -1,0 +1,13 @@
+# Docker compose file, simplifies running container
+# Version composes the file format version.
+version: '3'
+services: 
+    web:
+        build: . 
+        ports: 
+            - "5000:5000"
+        volumes:
+            - .:/app
+            
+
+    
